@@ -2,14 +2,14 @@
 This project is a Web-Based Computer Vision Object Measurement Tool built with Flask and OpenCV. Its primary function is to measure the real-world dimensions of objects in images or videos using a known reference object, such as a square card.
 
 Core Features
-# # Web Application Interface 🌐
+# # Web Application Interface 
 Flask Framework: The project is implemented as a web application using the Flask micro-framework, making it accessible via a web browser.
 File Uploads: Users can upload image or video files directly through the web interface.
 Allowed Extensions: Supports various image (.png, .jpg, .jpeg) and video (.mp4, .avi, .mov) formats.
 Max Size Limit: Implements a 10 MB maximum upload size limit.
 Dedicated Upload Routes: Includes separate routes for image (/upload) and video (/upload_video) processing.
 
-# # Computer Vision Measurement 📐
+# # Computer Vision Measurement 
 Reference-Based Scaling: The core measurement logic relies on a known reference object (configured as a 5.0 cm×5.0 cm square card by default) to establish a pixels-per-centimeter ratio.
 Object Detection and Contour Analysis:
 Uses OpenCV to preprocess frames (grayscale, Gaussian blur, Canny edge detection) and find contours of objects.
@@ -19,7 +19,7 @@ Real-World Dimension Calculation:
 Measures the dimensions (width and height) of detected objects in pixels.
 Converts pixel measurements to centimeters (cm) using the scale factor derived from the reference object.
 
-# # Media Processing Capabilities 🖼️
+# # Media Processing Capabilities 
 Image Processing:
 Takes an uploaded image, processes it to detect and measure objects.
 Outputs an annotated image with bounding boxes and dimensions labeled on the objects.
