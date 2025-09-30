@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Length Detector</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .upload-box {
+            border: 2px dashed #666;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+        }
+
+        input[type="file"] {
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+    </style>
+</head>
+<body>
+    <h1>📏 Image Length Detector</h1>
+    <p>Upload an image with a 5x5 cm reference card.</p>
+
+    <div class="upload-box">
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <input type="file" name="image" accept="image/*" required><br>
+            <button type="submit">Upload & Measure</button>
+        </form>
+    </div>
+    <h2>🎥 Upload a Video</h2>
+    <p>Upload a video with a 5x5 cm reference card.</p>
+    <div class="upload-box">
+        <form action="/upload_video" method="post" enctype="multipart/form-data">
+            <input type="file" name="video" accept="video/*" required><br>
+            <button type="submit">Upload & Measure Video</button>
+        </form>
+    </div>
+
+</body>
+</html>
